@@ -1,6 +1,6 @@
 # Looker Studio Dashboard
 
-**Public link:** : https://datastudio.google.com/reporting/bfff4439-7534-4b7b-a4be-79069a128587
+https://datastudio.google.com/reporting/bfff4439-7534-4b7b-a4be-79069a128587
 
 ## Screenshots
 
